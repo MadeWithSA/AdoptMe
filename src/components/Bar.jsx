@@ -1,0 +1,2 @@
+import {motion} from 'framer-motion';
+export default function Bar({label,v,color='from-amber-400 to-orange-500'}){return <div><div className="flex justify-between text-xs font-semibold mb-1"><span>{label}</span><span>{Math.round(v)}%</span></div><div className="h-2.5 rounded-full bg-stone-200 dark:bg-white/10 overflow-hidden"><motion.div initial={{width:0}} animate={{width:`${v}%`}} transition={{duration:.9,ease:'easeOut'}} className={`h-full rounded-full bg-gradient-to-r ${color}`}/></div></div>}
